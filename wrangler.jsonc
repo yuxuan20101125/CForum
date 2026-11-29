@@ -28,7 +28,7 @@
     {
       "binding": "cforum_db",
       "database_name": "cforum-db",
-      "database_id": "851270eb-80b8-4e31-825e-645d444898d6",
+      "database_id": "a455d680-6970-4443-b0ba-74af0af15965",
       "remote": true,
       "migrations_dir": "migrations"
     }
